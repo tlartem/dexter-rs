@@ -1,0 +1,96 @@
+{
+  "repository": "SteelmanLabs/Dexter-1-0.8B",
+  "revision": "96ffac45378292ec2ec1eb1964e5667a7edd8b10",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1580,
+      "algorithm": "git-blob-sha1",
+      "digest": "b2ef89be59c5792bf037a43d1bb69d922d28e9d8"
+    },
+    {
+      "path": "LICENSE",
+      "size": 11358,
+      "algorithm": "git-blob-sha1",
+      "digest": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    {
+      "path": "README.md",
+      "size": 3593,
+      "algorithm": "git-blob-sha1",
+      "digest": "89baaa948167910f5af25e2528c9271dddb7de0f"
+    },
+    {
+      "path": "model_settings.json",
+      "size": 308,
+      "algorithm": "git-blob-sha1",
+      "digest": "17a2b88fd225c5fdc4afdcabb903ff1051de9788"
+    },
+    {
+      "path": "pretrained_model/config.json",
+      "size": 883,
+      "algorithm": "git-blob-sha1",
+      "digest": "ec924a78570a8c975c25aa56b02a42c9719edd0e"
+    },
+    {
+      "path": "pretrained_model/model.safetensors",
+      "size": 4433456944,
+      "algorithm": "sha256",
+      "digest": "55ba0e092d13f1369c4c2966d5d9c35be05011b38d0451a3bd19b5839fa13639"
+    },
+    {
+      "path": "pretrained_model/policy_preprocessor_step_5_normalizer_processor.safetensors",
+      "size": 368,
+      "algorithm": "sha256",
+      "digest": "3f72decee9d0bb0ae2d22153de5542b74efdc28b8c1eadd04c51876bf231101c"
+    },
+    {
+      "path": "processor/chat_template.jinja",
+      "size": 7755,
+      "algorithm": "git-blob-sha1",
+      "digest": "0ef09f214eaa6d9bca297988afc1454b5827b2c7"
+    },
+    {
+      "path": "processor/config.json",
+      "size": 2584,
+      "algorithm": "git-blob-sha1",
+      "digest": "0d6e07b132179f82595ad37b2fa051d766113745"
+    },
+    {
+      "path": "processor/merges.txt",
+      "size": 3353259,
+      "algorithm": "git-blob-sha1",
+      "digest": "a494e019ca1502219fd0128658b979e5f05ae8e8"
+    },
+    {
+      "path": "processor/preprocessor_config.json",
+      "size": 390,
+      "algorithm": "git-blob-sha1",
+      "digest": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+    },
+    {
+      "path": "processor/tokenizer.json",
+      "size": 12807982,
+      "algorithm": "sha256",
+      "digest": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    },
+    {
+      "path": "processor/tokenizer_config.json",
+      "size": 16709,
+      "algorithm": "git-blob-sha1",
+      "digest": "fae3ce993e07c092ad024dde45e592379fde91bb"
+    },
+    {
+      "path": "processor/video_preprocessor_config.json",
+      "size": 385,
+      "algorithm": "git-blob-sha1",
+      "digest": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe"
+    },
+    {
+      "path": "processor/vocab.json",
+      "size": 6722759,
+      "algorithm": "git-blob-sha1",
+      "digest": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176"
+    }
+  ]
+}
